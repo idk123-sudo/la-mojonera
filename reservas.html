@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reserva tu mesa en La Mojonera — Restaurante en Almería. Comidas y cenas de martes a domingo." />
+  <title>Reservas | La Mojonera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/reservas.css" />
+</head>
+<body>
+
+  <nav class="nav nav--dark" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">La Mojonera</a>
+      <div class="nav__links">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="carta.html">La carta</a>
+        <a href="espacio.html">El espacio</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <a href="reservas.html" class="nav__cta">Reservar</a>
+      <button class="nav__burger" id="burger" aria-label="Abrir menú"><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__inner">
+      <a href="nosotros.html" class="mobile-menu__link">Nosotros</a>
+      <a href="carta.html" class="mobile-menu__link">La carta</a>
+      <a href="espacio.html" class="mobile-menu__link">El espacio</a>
+      <a href="contacto.html" class="mobile-menu__link">Contacto</a>
+      <a href="reservas.html" class="mobile-menu__link accent">Reservar mesa</a>
+    </div>
+  </div>
+
+  <header class="page-header">
+    <div class="page-header__img">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80" alt="Mesa elegante" />
+    </div>
+    <div class="page-header__overlay"></div>
+    <div class="page-header__content">
+      <span class="page-header__pre">Tu mesa te espera</span>
+      <h1 class="page-header__title">Reservas</h1>
+      <p class="page-header__sub">Asegura tu experiencia gastronómica</p>
+    </div>
+  </header>
+
+  <section class="booking">
+    <div class="container">
+      <div class="booking__grid">
+        <div class="booking__info reveal">
+          <span class="label">Información</span>
+          <h2 class="heading-2">Planifica tu visita</h2>
+          <p class="booking__desc">Cada detalle importa. Reserva con antelación y déjate llevar por una experiencia gastronómica auténticamente almeriense. Para grupos de más de 8 personas, contacta por teléfono.</p>
+          <div class="booking__details">
+            <div class="booking__detail">
+              <span class="booking__detail-title">Comidas</span>
+              <span class="booking__detail-value">13:30 — 16:00</span>
+            </div>
+            <div class="booking__detail">
+              <span class="booking__detail-title">Cenas</span>
+              <span class="booking__detail-value">20:30 — 23:30</span>
+            </div>
+            <div class="booking__detail">
+              <span class="booking__detail-title">Abierto</span>
+              <span class="booking__detail-value">Martes a Domingo</span>
+            </div>
+            <div class="booking__detail">
+              <span class="booking__detail-title">Cerrado</span>
+              <span class="booking__detail-value">Lunes</span>
+            </div>
+          </div>
+          <div class="booking__phone">
+            <span class="booking__phone-label">Teléfono de reservas</span>
+            <a href="tel:+34950123456" class="booking__phone-num">950 123 456</a>
+          </div>
+        </div>
+        <div class="booking__form-wrap reveal">
+          <form class="booking__form" id="bookingForm">
+            <h3 class="booking__form-title">Solicitar reserva</h3>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="name">Nombre</label>
+                <input type="text" id="name" placeholder="Tu nombre" required />
+              </div>
+              <div class="form__group">
+                <label for="phone">Teléfono</label>
+                <input type="tel" id="phone" placeholder="600 000 000" required />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="date">Fecha</label>
+                <input type="date" id="date" required />
+              </div>
+              <div class="form__group">
+                <label for="time">Hora</label>
+                <select id="time" required>
+                  <option value="">Seleccionar</option>
+                  <optgroup label="Comidas">
+                    <option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option>
+                  </optgroup>
+                  <optgroup label="Cenas">
+                    <option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+            <div class="form__group">
+              <label>Comensales</label>
+              <div class="form__counter">
+                <button type="button" class="form__counter-btn" id="guestMinus">−</button>
+                <span class="form__counter-val" id="guestVal">2</span>
+                <button type="button" class="form__counter-btn" id="guestPlus">+</button>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="notes">Notas</label>
+              <textarea id="notes" rows="3" placeholder="Alergias, celebración, peticiones especiales..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--full" id="submitBtn">Confirmar reserva</button>
+          </form>
+          <div class="booking__success" id="bookingSuccess">
+            <div class="booking__success-icon">✓</div>
+            <h3>Reserva enviada</h3>
+            <p>Te confirmaremos tu mesa en breve. ¡Gracias por elegirnos!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">La Mojonera</span>
+          <p>Cocina mediterránea de raíz.<br>Almería, Andalucía.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navegar</h4>
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="carta.html">La carta</a>
+          <a href="espacio.html">El espacio</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="footer__col">
+          <h4>Horario</h4>
+          <div class="footer__schedule">
+            <span>Lunes <em>Cerrado</em></span>
+            <span>Mar – Jue <em>13:30–16:00 / 20:30–23:00</em></span>
+            <span>Vie – Sáb <em>13:30–16:30 / 20:30–23:30</em></span>
+            <span>Domingo <em>13:30–16:30</em></span>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Contacto</h4>
+          <a href="tel:+34950123456">950 123 456</a>
+          <a href="mailto:info@lamojonera.es">info@lamojonera.es</a>
+          <span>C/ Mayor 14, 04120<br>La Mojonera, Almería</span>
+        </div>
+      </div>
+      <div class="footer__bottom"><p>© 2025 La Mojonera. Todos los derechos reservados.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

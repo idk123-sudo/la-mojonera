@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="La Mojonera — Restaurante en Almería. Cocina mediterránea con producto local del mar y la huerta almeriense." />
+  <title>La Mojonera | Restaurante en Almería</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/home.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">La Mojonera</a>
+      <div class="nav__links">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="carta.html">La carta</a>
+        <a href="espacio.html">El espacio</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <a href="reservas.html" class="nav__cta">Reservar</a>
+      <button class="nav__burger" id="burger" aria-label="Abrir menú"><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__inner">
+      <a href="nosotros.html" class="mobile-menu__link">Nosotros</a>
+      <a href="carta.html" class="mobile-menu__link">La carta</a>
+      <a href="espacio.html" class="mobile-menu__link">El espacio</a>
+      <a href="contacto.html" class="mobile-menu__link">Contacto</a>
+      <a href="reservas.html" class="mobile-menu__link accent">Reservar mesa</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero__img">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80" alt="Mesa de restaurante elegante" />
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <span class="hero__pre">Almería, Andalucía</span>
+      <h1 class="hero__title">La Mojonera</h1>
+      <p class="hero__sub">Cocina mediterránea de raíz</p>
+      <div class="hero__actions">
+        <a href="carta.html" class="btn">Descubrir la carta</a>
+        <a href="reservas.html" class="btn btn--outline">Reservar mesa</a>
+      </div>
+    </div>
+    <div class="hero__scroll"><div class="hero__scroll-line"></div></div>
+  </header>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Producto local</span><span class="marquee__dot">·</span>
+      <span>Cocina de mercado</span><span class="marquee__dot">·</span>
+      <span>Sabor almeriense</span><span class="marquee__dot">·</span>
+      <span>Gambas de Garrucha</span><span class="marquee__dot">·</span>
+      <span>Aceite virgen extra</span><span class="marquee__dot">·</span>
+      <span>Vinos de la tierra</span><span class="marquee__dot">·</span>
+      <span>Producto local</span><span class="marquee__dot">·</span>
+      <span>Cocina de mercado</span><span class="marquee__dot">·</span>
+      <span>Sabor almeriense</span><span class="marquee__dot">·</span>
+      <span>Gambas de Garrucha</span><span class="marquee__dot">·</span>
+      <span>Aceite virgen extra</span><span class="marquee__dot">·</span>
+      <span>Vinos de la tierra</span><span class="marquee__dot">·</span>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <div class="container">
+      <div class="intro__grid">
+        <div class="intro__img reveal">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="Chef preparando plato" />
+        </div>
+        <div class="reveal">
+          <span class="label">Nuestra historia</span>
+          <h2 class="heading-2">De la huerta y el mar a tu mesa</h2>
+          <p class="intro__desc">En La Mojonera creemos en la cocina honesta. Trabajamos cada día con los mejores productos de Almería — las gambas rojas de Garrucha, las verduras de nuestra huerta, el aceite de oliva virgen extra — para crear platos que hablan de tradición y territorio.</p>
+          <a href="nosotros.html" class="intro__link">Conocer nuestra historia →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="highlights">
+    <div class="container">
+      <div class="highlights__header reveal">
+        <span class="label">De nuestra carta</span>
+        <h2 class="heading-2">Platos destacados</h2>
+        <p class="highlights__sub">Sabores que definen nuestra cocina</p>
+      </div>
+      <div class="highlights__grid">
+        <div class="highlights__card reveal">
+          <div class="highlights__card-img">
+            <img src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?w=600&q=80" alt="Gambas al ajillo" />
+          </div>
+          <div class="highlights__card-body">
+            <div class="highlights__card-top">
+              <h3>Gambas rojas al ajillo</h3>
+              <span class="highlights__price">18 €</span>
+            </div>
+            <p>Gambas de Garrucha, ajo laminado, guindilla y aceite de oliva</p>
+          </div>
+        </div>
+        <div class="highlights__card reveal">
+          <div class="highlights__card-img">
+            <img src="https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=600&q=80" alt="Dorada a la sal" />
+          </div>
+          <div class="highlights__card-body">
+            <div class="highlights__card-top">
+              <h3>Dorada a la sal</h3>
+              <span class="highlights__price">22 €</span>
+            </div>
+            <p>Del Mediterráneo, con patatas confitadas y alioli suave</p>
+          </div>
+        </div>
+        <div class="highlights__card reveal">
+          <div class="highlights__card-img">
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80" alt="Chuletón" />
+          </div>
+          <div class="highlights__card-body">
+            <div class="highlights__card-top">
+              <h3>Chuletón madurado</h3>
+              <span class="highlights__price">28 €</span>
+            </div>
+            <p>40 días de maduración, patatas pajas y pimientos asados</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:56px;" class="reveal">
+        <a href="carta.html" class="btn btn--ghost">Ver la carta completa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote">
+    <div class="container">
+      <div class="quote__inner reveal">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=80" alt="Plato gastronómico" class="quote__bg" />
+        <div class="quote__overlay"></div>
+        <div class="quote__content">
+          <blockquote><p>&ldquo;Cocinar es un acto de amor, comer juntos es celebrar la vida.&rdquo;</p></blockquote>
+          <a href="reservas.html" class="btn btn--white">Reservar una experiencia</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">La Mojonera</span>
+          <p>Cocina mediterránea de raíz.<br>Almería, Andalucía.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navegar</h4>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="carta.html">La carta</a>
+          <a href="espacio.html">El espacio</a>
+          <a href="reservas.html">Reservas</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="footer__col">
+          <h4>Horario</h4>
+          <div class="footer__schedule">
+            <span>Lunes <em>Cerrado</em></span>
+            <span>Mar – Jue <em>13:30–16:00 / 20:30–23:00</em></span>
+            <span>Vie – Sáb <em>13:30–16:30 / 20:30–23:30</em></span>
+            <span>Domingo <em>13:30–16:30</em></span>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Contacto</h4>
+          <a href="tel:+34950123456">950 123 456</a>
+          <a href="mailto:info@lamojonera.es">info@lamojonera.es</a>
+          <span>C/ Mayor 14, 04120<br>La Mojonera, Almería</span>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 La Mojonera. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

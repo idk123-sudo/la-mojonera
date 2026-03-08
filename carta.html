@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="La carta de La Mojonera — Entrantes, pescados, carnes y postres elaborados con producto almeriense de temporada." />
+  <title>La Carta | La Mojonera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/carta.css" />
+</head>
+<body>
+
+  <nav class="nav nav--dark" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">La Mojonera</a>
+      <div class="nav__links">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="carta.html" class="active">La carta</a>
+        <a href="espacio.html">El espacio</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <a href="reservas.html" class="nav__cta">Reservar</a>
+      <button class="nav__burger" id="burger" aria-label="Abrir menú"><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__inner">
+      <a href="nosotros.html" class="mobile-menu__link">Nosotros</a>
+      <a href="carta.html" class="mobile-menu__link">La carta</a>
+      <a href="espacio.html" class="mobile-menu__link">El espacio</a>
+      <a href="contacto.html" class="mobile-menu__link">Contacto</a>
+      <a href="reservas.html" class="mobile-menu__link accent">Reservar mesa</a>
+    </div>
+  </div>
+
+  <header class="page-header">
+    <div class="page-header__img">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80" alt="Platos gastronómicos" />
+    </div>
+    <div class="page-header__overlay"></div>
+    <div class="page-header__content">
+      <span class="page-header__pre">Nuestra propuesta</span>
+      <h1 class="page-header__title">La Carta</h1>
+      <p class="page-header__sub">Producto almeriense de temporada, elaborado con pasión</p>
+    </div>
+  </header>
+
+  <section class="carta-section">
+    <div class="container">
+      <div class="menu__tabs" id="menuTabs">
+        <button class="menu__tab active" data-tab="entrantes">Entrantes</button>
+        <button class="menu__tab" data-tab="mar">Del mar</button>
+        <button class="menu__tab" data-tab="tierra">De la tierra</button>
+        <button class="menu__tab" data-tab="postres">Postres</button>
+      </div>
+
+      <div class="menu__panel active" id="panel-entrantes">
+        <div class="menu__grid">
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=500&q=80" alt="Salmorejo" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Salmorejo de la casa</h3><span class="menu__price">8 €</span></div>
+              <p>Tomate raf, jamón ibérico, huevo de corral y AOVE de Almería</p>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?w=500&q=80" alt="Gambas al ajillo" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Gambas rojas al ajillo</h3><span class="menu__price">18 €</span></div>
+              <p>Gambas de Garrucha, ajo laminado, guindilla y aceite de oliva</p>
+              <span class="menu__badge">Especialidad</span>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=500&q=80" alt="Jamón ibérico" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Jamón ibérico cortado a mano</h3><span class="menu__price">16 €</span></div>
+              <p>Ibérico de bellota con tostadas de pan artesano y tomate</p>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=500&q=80" alt="Ensalada" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Ensalada de la huerta</h3><span class="menu__price">9 €</span></div>
+              <p>Tomate raf, pepino, cebolla morada, aceitunas y mojama</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" id="panel-mar">
+        <div class="menu__grid">
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=500&q=80" alt="Dorada a la sal" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Dorada a la sal</h3><span class="menu__price">22 €</span></div>
+              <p>Del Mediterráneo, con patatas confitadas y alioli suave</p>
+              <span class="menu__badge">Especialidad</span>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" alt="Fritura" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Fritura variada</h3><span class="menu__price">17 €</span></div>
+              <p>Boquerones, puntillitas, calamares y pijotas con limón</p>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500&q=80" alt="Pulpo" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Pulpo a la brasa</h3><span class="menu__price">19 €</span></div>
+              <p>Sobre crema de patata trufada y pimentón de la Vera</p>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1625944525903-1501528613db?w=500&q=80" alt="Boquerones" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Boquerones en vinagre</h3><span class="menu__price">11 €</span></div>
+              <p>Marinados en vinagre de Jerez con ajo y perejil fresco</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" id="panel-tierra">
+        <div class="menu__grid">
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1558030006-450675393462?w=500&q=80" alt="Chuletón" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Chuletón madurado</h3><span class="menu__price">28 €</span></div>
+              <p>40 días de maduración, patatas pajas y pimientos asados</p>
+              <span class="menu__badge">Especialidad</span>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1514516345957-556ca7d90a29?w=500&q=80" alt="Cordero" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Cordero al horno</h3><span class="menu__price">24 €</span></div>
+              <p>Pierna lechal asada lentamente con romero y patatas</p>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=500&q=80" alt="Pollo" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Pollo de corral al limón</h3><span class="menu__price">16 €</span></div>
+              <p>Con almendras marcona de Almería y verduras asadas</p>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500&q=80" alt="Rabo de toro" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Rabo de toro estofado</h3><span class="menu__price">20 €</span></div>
+              <p>Cocinado a fuego lento con vino tinto y puré de tubérculos</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" id="panel-postres">
+        <div class="menu__grid">
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80" alt="Tocino de cielo" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Tocino de cielo</h3><span class="menu__price">6 €</span></div>
+              <p>Receta tradicional andaluza con huevos de corral</p>
+              <span class="menu__badge">Especialidad</span>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=500&q=80" alt="Tarta de queso" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Tarta de queso</h3><span class="menu__price">7 €</span></div>
+              <p>Queso de cabra, base de galleta y coulis de frutos rojos</p>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?w=500&q=80" alt="Coulant" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Coulant de almendra</h3><span class="menu__price">7 €</span></div>
+              <p>Almendra marcona con helado de vainilla y caramelo salado</p>
+            </div>
+          </div>
+          <div class="menu__card reveal">
+            <div class="menu__card-img"><img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&q=80" alt="Quesos" /></div>
+            <div class="menu__card-body">
+              <div class="menu__card-top"><h3>Tabla de quesos</h3><span class="menu__price">8 €</span></div>
+              <p>Selección de quesos andaluces con membrillo casero</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="carta-cta">
+    <div class="container reveal">
+      <p>¿Has encontrado tu plato? Te esperamos.</p>
+      <a href="reservas.html" class="btn">Reservar mesa</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">La Mojonera</span>
+          <p>Cocina mediterránea de raíz.<br>Almería, Andalucía.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navegar</h4>
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="carta.html">La carta</a>
+          <a href="espacio.html">El espacio</a>
+          <a href="reservas.html">Reservas</a>
+        </div>
+        <div class="footer__col">
+          <h4>Horario</h4>
+          <div class="footer__schedule">
+            <span>Lunes <em>Cerrado</em></span>
+            <span>Mar – Jue <em>13:30–16:00 / 20:30–23:00</em></span>
+            <span>Vie – Sáb <em>13:30–16:30 / 20:30–23:30</em></span>
+            <span>Domingo <em>13:30–16:30</em></span>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Contacto</h4>
+          <a href="tel:+34950123456">950 123 456</a>
+          <a href="mailto:info@lamojonera.es">info@lamojonera.es</a>
+          <span>C/ Mayor 14, 04120<br>La Mojonera, Almería</span>
+        </div>
+      </div>
+      <div class="footer__bottom"><p>© 2025 La Mojonera. Todos los derechos reservados.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
